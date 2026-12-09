@@ -2,7 +2,7 @@
 Contributors: hashthemes
 Tags: elementor addons, elementor, elementor widgets, elementor templates, elementor extensions
 Requires at least: 6.3
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 2.7.4
 Requires PHP: 7.4
 License: GPLv2 or later
